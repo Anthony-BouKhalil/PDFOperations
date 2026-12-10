@@ -4,6 +4,7 @@
     "type": "module",
     "scripts": {
         "build": "vite build",
+        "build:poc": "vite build --config vite.poc.config.js",
         "dev": "vite",
         "test:pdf": "node --test tests/frontend/*.test.js"
     },

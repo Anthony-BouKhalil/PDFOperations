@@ -2,30 +2,8 @@
     "view": "layout.default",
     "path": "/",
     "title": "PDF Operations",
-    "eyebrow": "PDF tools. Private by design.",
-    "headline": "Your PDFs, handled with care.",
-    "description": "A focused browser workspace for the PDF tasks that slow you down. Combine, split, protect, watermark, reorder, and rotate documents without sending them to a server.",
-    "features": [
-        {
-            "number": "01",
-            "title": "Merge PDFs",
-            "description": "Bring multiple documents together into one clean, easy-to-share file."
-        },
-        {
-            "number": "02",
-            "title": "Split page ranges",
-            "description": "Extract just the pages you need, leaving the original document untouched."
-        },
-        {
-            "number": "03",
-            "title": "Protect documents",
-            "description": "Add AES-256 password protection locally in your browser."
-        },
-        {
-            "number": "04",
-            "title": "Make quick edits",
-            "description": "Add watermarks, change page order, or rotate pages in a few steps."
-        }
-    ],
-    "privacy_note": "Your PDF files and passwords stay on your device. They are never uploaded to the Laravel server."
+    "eyebrow": "A small set of useful PDF tools",
+    "headline": "Six ways to fix a PDF.",
+    "headline_accent": "Zero uploads.",
+    "description": "Merge, split, reorder, rotate, watermark, or password-protect your documents. Everything runs in this browser; your files are never uploaded."
 }
