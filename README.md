@@ -1,13 +1,31 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+## PDF Operations
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+A private browser-based PDF workspace built with Laravel and Vite. Merge PDFs, split page ranges, protect documents with AES-256, add watermarks, reorder pages, and rotate pages. PDF editing is handled with `pdf-lib`; password protection runs locally through qpdf WebAssembly. PDF files and passwords are not uploaded to the Laravel server.
 
-## About Laravel
+### Requirements
+
+- PHP 8.2 or newer and Composer
+- Node.js 20.19+ or 22.12+
+
+### Run locally
+
+Install PHP and JavaScript dependencies, then run Laravel and Vite in separate terminals:
+
+```sh
+composer install
+cp .env.example .env
+php artisan key:generate
+npm install
+php artisan serve
+```
+
+```sh
+npm run dev
+```
+
+Build production assets with `npm run build`. Run the PHP and PDF operation tests with `php artisan test` and `npm run test:pdf`.
+
+## Built with Laravel
 
 Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
 

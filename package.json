@@ -4,7 +4,16 @@
     "type": "module",
     "scripts": {
         "build": "vite build",
-        "dev": "vite"
+        "dev": "vite",
+        "test:pdf": "node --test tests/frontend/*.test.js"
+    },
+    "engines": {
+        "node": "^20.19.0 || >=22.12.0"
+    },
+    "dependencies": {
+        "@arshad-shah/qpdf-wasm": "^0.1.0",
+        "bootstrap": "^6.0.0-alpha.2",
+        "pdf-lib": "^1.17.1"
     },
     "devDependencies": {
         "@tailwindcss/vite": "^4.0.0",
